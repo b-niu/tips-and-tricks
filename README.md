@@ -18,6 +18,7 @@
 | 笔记 | 内容 |
 |------|------|
 | [windows-tips.md](os-and-terminal/windows-tips.md) | Windows 运维与常用命令 |
+| [wsl.md](os-and-terminal/wsl.md) | WSL2 路径互通与右键菜单 |
 | [shell-tricks.md](os-and-terminal/shell-tricks.md) | PowerShell / Bash 快捷键与脚本片段 |
 | [bash-vs-powershell.md](os-and-terminal/bash-vs-powershell.md) | Bash 与 PowerShell 命令对照表 |
 | [ssh-proxy.md](os-and-terminal/ssh-proxy.md) | SSH 免密、代理配置 |
@@ -57,6 +58,8 @@
 
 - [windows-tips.md](os-and-terminal/windows-tips.md)
   - [常用操作](os-and-terminal/windows-tips.md#常用操作) · [其他操作](os-and-terminal/windows-tips.md#其他操作) · [踩坑记录](os-and-terminal/windows-tips.md#踩坑记录)
+- [wsl.md](os-and-terminal/wsl.md)
+  - [路径互转](os-and-terminal/wsl.md#路径互转) · [从 WSL 调起 Windows 程序](os-and-terminal/wsl.md#从-wsl-调起-windows-程序) · [资源管理器直达 Linux 目录](os-and-terminal/wsl.md#资源管理器直达-linux-目录) · [右键「在此处打开 WSL」](os-and-terminal/wsl.md#右键在此处打开-wsl) · [踩坑记录](os-and-terminal/wsl.md#踩坑记录)
 - [shell-tricks.md](os-and-terminal/shell-tricks.md)
   - [PowerShell 片段](os-and-terminal/shell-tricks.md#powershell-片段) · [Bash 片段](os-and-terminal/shell-tricks.md#bash-片段) · [踩坑记录](os-and-terminal/shell-tricks.md#踩坑记录)
 - [bash-vs-powershell.md](os-and-terminal/bash-vs-powershell.md)
